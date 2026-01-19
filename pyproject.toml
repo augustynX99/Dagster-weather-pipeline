@@ -1,0 +1,11 @@
+
+
+
+
+[project]
+name = "dagster-weather"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+[tool.dagster]
+module_name = "weather_pipeline.definitions"
